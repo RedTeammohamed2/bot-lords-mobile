@@ -1,0 +1,8 @@
+{
+    "speed_main": 0.001,
+    "speed_secondary": 0.001,
+    "max_attempts": 4.705,
+    "sound_enabled": false,
+    "appearance": "Dark",
+    "operation_repeats": 100
+}
